@@ -12,5 +12,6 @@
   "sounds": "none",
   "image": "docs/scene0.png",
   "color": "#65F6DD",
-  "video": "https://github.com/jphrased/hyperspace-afterdark/releases/download/v0.1.0/AFTERDARK.mp4"
+  "video": "https://github.com/jphrased/hyperspace-afterdark/releases/download/v0.1.0/AFTERDARK.mp4",
+  "cheat": "https://github.com/jphrased/hyperspace-afterdark/releases/download/v0.1.0/AFTERDARK-Screen-Guide.pdf"
 }

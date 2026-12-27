@@ -2,6 +2,8 @@
 
 A six-track groovebox for the **M-VAVE FM-1**. Sequence drums and bass, play chords with one key, and turn a live set into a 240 × 240 light show.
 
+**[Read the illustrated screen guide (PDF)](docs/AFTERDARK-Screen-Guide.pdf)** · 16 pages with 56 simulator captures, a clickable index and all 17 SHOW scenes.
+
 [Watch the 45-second performance](https://github.com/jphrased/hyperspace-afterdark/releases/download/v0.1.0/AFTERDARK.mp4) · [Get the experimental firmware](https://github.com/jphrased/hyperspace-afterdark/releases/tag/v0.1.0) · [Controls](docs/controls.md) · [128 presets](docs/presets.txt)
 
 | Event Horizon | Asteroid Belt | Neon Circuit |
