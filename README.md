@@ -23,7 +23,7 @@ The sequencer has eight 16-step patterns, eight drum lanes and 12 synth voices. 
 
 ## Before installing
 
-**Experimental v0.1.0.** jphrased reports that AFTERDARK runs on one physical FM-1. The simulator passed the control and scene checks. The full installation, USB identity, firmware switching and interrupted-update recovery checks are still unconfirmed.
+**Experimental v0.1.0.** On one physical FM-1, jphrased tested AFTERDARK, switched to another firmware and successfully reinstalled AFTERDARK. The simulator passed the control and scene checks. The exact firmware versions used for switching, USB identity and interrupted-update recovery remain unconfirmed.
 
 Make a whole-flash backup and keep it somewhere safe. Switching firmware may overwrite previous settings, songs or presets. AFTERDARK uses its own storage layout and autosaves. Compatibility with other firmware saves is unverified.
 
