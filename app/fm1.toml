@@ -1,0 +1,28 @@
+# VOLTGRID's build settings (fm1-base tools/build.py explains each key)
+name = "AFTERDARK"
+id_prefix = "FM-1_937"
+usb_manufacturer = "AFTERDARK"
+usb_product = "AFTERDARK FM-1"
+usb_serial = true
+o2 = ["eng.c", "vgfx.c"]
+include = ["."]
+words = "words.tsv"
+ram_layout = "packed"
+ble = false
+lcd_panel = true
+usb_audio_in = true
+usb_audio_out = false
+crash_history = true
+font_trim = true
+font_pack = true
+tagline = "a neon groovebox for the FM-1"
+licence = "MIT"
+author = "Jay"
+description = "Drums, 808, bass, one-key chords, lead and strange space sounds with a 16-step sequencer, thirty-two live effects and a glowing vector screen."
+tags = ["groovebox", "synth", "sequencer", "drum-machine", "chords"]
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp by Leo Kuroshita (Hugelton Instruments), MPL-2.0. Fonts: Orbitron and Oxanium, SIL OFL 1.1."
+# (no public home yet: these point at the base this is built on; change them before publishing)
+repo = "https://github.com/charlesvestal/fm1-base"
+install = "https://github.com/charlesvestal/fm1-base"
+site = "https://github.com/charlesvestal/fm1-base"
+

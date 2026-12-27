@@ -1,0 +1,9 @@
+app/build/
+app/web/
+build/
+*.fwsc
+*.bin
+*.mp4
+*.log
+*.wav
+__pycache__/

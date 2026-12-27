@@ -1,0 +1,37 @@
+wait 3000
+expect track 4
+expect preset 67
+turn PRESET 60
+expect preset 127
+turn PRESET 1
+expect preset 0
+tap PLAY
+wait 1500
+shot home.png
+tap HOME
+expect page 10
+wait 1800
+shot scene0.png
+tap HOME
+wait 1800
+shot scene1.png
+tap HOME
+wait 1800
+shot scene2.png
+tap HOME
+wait 1800
+shot scene3.png
+tap HOME
+wait 1800
+shot scene4.png
+tap HOME
+wait 1800
+shot scene5.png
+tap PLAY
+tap EDIT
+wait 36000
+shot idle.png
+turn K1 1
+wait 500
+shot wake.png
+expect page 1

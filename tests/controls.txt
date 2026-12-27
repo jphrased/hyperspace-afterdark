@@ -1,0 +1,231 @@
+# every control does what the manual says (host simulator; exit 1 on a mismatch)
+wait 3000
+expect page 0
+expect playing 0
+expect bpm 136
+tap PLAY
+wait 2000
+expect playing 1
+# tracks: SELECT, SEL tapped, SEL + white key, SEL + black key mutes
+turn SELECT 1
+expect track 5
+tap SEL
+wait 60
+expect track 0
+press SEL
+tapkey w3
+release SEL
+wait 60
+expect track 3
+# pages
+tap EDIT
+expect page 1
+tap ENV
+expect page 2
+tap LFO
+expect page 3
+tap FX
+expect page 4
+tap GLO
+expect page 5
+tap ARP
+expect page 6
+tap SEQ
+expect page 7
+tap SEQ
+expect page 8
+tap SAVE
+expect page 9
+tap HOME
+expect page 0
+# a preset, a kit
+turn PRESET 1
+expect preset 72
+press SEL
+tapkey w0
+release SEL
+turn PRESET 1
+expect kit 0
+tap PLAY
+wait 300
+expect playing 0
+# an empty song: steps go in and out, a held step takes the knobs
+tap SAVE
+tapkey w15
+wait 200
+expect allsteps 0
+expect bpm 120
+tap SEQ
+expect track 0
+tapkey w0
+tapkey w4
+tapkey w8
+wait 60
+expect steps 3
+expect hit0 2
+tapkey w4
+wait 60
+expect steps 2
+key w8 down
+wait 60
+turn K2 2
+key w8 up
+wait 60
+expect hit8 10
+expect steps 2
+tapkey b3
+wait 60
+expect lane 3
+expect steps 0
+# a bass line by steps, then dice, undo, clear, undo
+press SEL
+tapkey w2
+release SEL
+tapkey w2
+tapkey w6
+wait 60
+expect steps 2
+press SEL
+tap PLAY
+release SEL
+wait 60
+expect steps >2
+press SEL
+tap OCT-
+release SEL
+wait 60
+expect steps 2
+press SEL
+tap REC
+release SEL
+wait 60
+expect steps 0
+press SEL
+tap OCT-
+release SEL
+wait 60
+expect steps 2
+# copy, paste into another pattern
+tapkey b8
+tap SEQ
+tapkey w2
+wait 100
+expect pat 2
+expect allsteps 0
+tap SEQ
+tapkey b9
+wait 60
+expect allsteps 4
+# live recording lands on the grid, with its length
+tap HOME
+press SEL
+tapkey w4
+release SEL
+tap REC
+expect rec 1
+tap PLAY
+wait 400
+key w0 down
+wait 500
+key w0 up
+wait 300
+expect steps 1
+expect note4 >1
+expect len4 4
+tap PLAY
+wait 200
+expect rec 0
+# a chord flavour, a chord sounds four voices, and lets go
+press SEL
+tapkey w3
+release SEL
+tapkey b2
+expect flav 2
+key w0 down
+wait 200
+expect voices 4
+key w0 up
+# the chain
+tap SEQ
+tap SEQ
+tapkey w8
+tapkey w9
+wait 60
+expect chain 2
+# save to slot 3, change, load it back
+wait 6000
+tap SAVE
+tapkey w2
+tap SAVE
+wait 300
+tap HOME
+turn K1 -10
+wait 60
+expect cutoff <60
+tap SAVE
+tapkey w2
+tapkey w2
+wait 300
+expect cutoff 76
+expect chain 2
+# the autosave outlives the power
+tap HOME
+turn K1 5
+wait 60
+expect cutoff 86
+wait 9000
+expect dirty 0
+reboot
+wait 3000
+expect cutoff 86
+expect track 3
+expect chain 2
+# MIDI in on channel 3 plays the bass; out goes the note of a key
+midi 92 30 64
+wait 100
+expect voices 1
+midi 82 30 00
+wait 50
+expect_no_out USB 92 30 64
+out
+press SEL
+tapkey w4
+release SEL
+out
+key w0 down
+wait 50
+key w0 up
+wait 50
+expect_out USB 94 41 64
+# every effect lets go
+tap FX
+tap PLAY
+wait 500
+key w15 down
+key w0 down
+wait 600
+key w0 up
+key w15 up
+wait 300
+expect playing 1
+# 1.1: HOME twice is the show, HOME again the next scene; the second bank of effects; the new demos
+tap PLAY
+tap HOME
+tap HOME
+expect page 10
+tap HOME
+wait 500
+expect page 10
+tap FX
+tap FX
+key w15 down
+wait 400
+key w15 up
+wait 200
+tap SAVE
+tapkey w13
+wait 100
+expect bpm 174
+tap PLAY
+wait 3000
+expect playing 1

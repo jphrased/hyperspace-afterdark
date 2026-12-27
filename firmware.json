@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "afterdark",
+  "name": "AFTERDARK",
+  "author": "Jay",
+  "license": "MIT",
+  "tagline": "a neon groovebox for the FM-1",
+  "description": "Drums, 808, bass, one-key chords, lead and strange space sounds with a 16-step sequencer, thirty-two live effects and a glowing vector screen.",
+  "tags": ["groovebox", "synth", "sequencer", "drum-machine", "chords"],
+  "install": "https://github.com/jphrased/hyperspace-afterdark/releases/tag/v0.1.0",
+  "site": "https://github.com/jphrased/hyperspace-afterdark",
+  "source": "https://github.com/jphrased/hyperspace-afterdark",
+  "screenshot": "docs/scene0.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "velocity", "pressure", "screen-reader"]
+  },
+  "credits": "Built on fm1-base by Charles Vestal and felucca-bsp by Leo Kuroshita (Hugelton Instruments), MPL-2.0. Fonts: Orbitron and Oxanium, SIL OFL 1.1. Barlow by Jeremy Tribby (SIL OFL 1.1)."
+}
