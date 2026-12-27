@@ -23,7 +23,7 @@ The sequencer has eight 16-step patterns, eight drum lanes and 12 synth voices. 
 
 ## Before installing
 
-**Experimental v0.1.0. Physical FM-1 operation and recovery have not been verified by the project.** The firmware compiled and passed the simulated controls and scene checks. Audio timing, display performance, USB detection, updating away and interrupted-update recovery still need hardware tests.
+**Experimental v0.1.0.** jphrased reports that AFTERDARK runs on one physical FM-1. The simulator passed the control and scene checks. The full installation, USB identity, firmware switching and interrupted-update recovery checks are still unconfirmed.
 
 Make a whole-flash backup and keep it somewhere safe. Switching firmware may overwrite previous settings, songs or presets. AFTERDARK uses its own storage layout and autosaves. Compatibility with other firmware saves is unverified.
 
@@ -35,6 +35,6 @@ See [the Linux build instructions](docs/build.md). The firmware source is in [ap
 
 ## Credits and licensing
 
-Jay's AFTERDARK builds on VOLTGRID and HYPERSPACE X. The application follows the [MIT license](LICENSE). Mutable Instruments Plaits by Émilie Gillet inspired the swarm, particle and phase distortion engines.
+AFTERDARK by **jphrased** builds on VOLTGRID and HYPERSPACE X. The application follows the [MIT license](LICENSE). Mutable Instruments Plaits by Émilie Gillet inspired the swarm, particle and phase distortion engines.
 
 The platform uses [fm1-base](https://github.com/charlesvestal/fm1-base/tree/a40f9e8d9f907b8fb741e09f60bc1379c7a21ae1) by Charles Vestal and [felucca-bsp](https://github.com/hugelton/felucca-bsp/tree/5e54988edf17cb2c189de1c1abbfcbbc92541824) by Leo Kuroshita / Hügelton Instruments. Those links provide the corresponding platform sources. See [platform licensing](https://github.com/charlesvestal/fm1-base/blob/a40f9e8d9f907b8fb741e09f60bc1379c7a21ae1/LICENSING.md) and [notices and license texts](LICENSES) for MPL-2.0, Apache-2.0 and the Orbitron, Oxanium and Barlow font licenses.
